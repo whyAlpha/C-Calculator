@@ -26,4 +26,4 @@ C Programming
 4. Run the generated executable.
 
 ## Author
-Alpha
+whyAlpha
